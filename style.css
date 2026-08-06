@@ -1,0 +1,1107 @@
+* {
+box-sizing: border-box;
+}
+
+
+body {
+margin: 0;
+background: #050505;
+color: white;
+font-family: Arial, sans-serif;
+min-height: 100vh;
+}
+
+
+/*==============
+    Header
+================*/
+
+
+.topbar {
+display: flex;
+align-items: center;
+justify-content: center;
+position: relative;
+padding: 25px;
+}
+
+.menu {
+position: absolute;
+left: 25px;
+font-size: 30px;
+cursor: pointer;
+}
+
+.logo {
+text-align: center;
+}
+
+
+.logo h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 4px;
+}
+
+.logo p {
+margin: 5px 0 0;
+font-size: 11px;
+color: #777;
+letter-spacing: 3px;
+}
+
+
+/*====================
+      Haubtbereich
+======================*/
+
+
+
+main {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 30px;
+padding: 40px 20px;
+}
+
+
+/*======================
+      Staus Karte
+========================*/
+
+
+.status-card {
+width: 90%;
+max-width: 420px;
+background: #101010;
+border: 1px solid #222;
+border-radius: 12px;
+padding: 25px;
+}
+
+
+.status-card h3 {
+margin-top: 0;
+color: #888;
+letter-spacing: 2px;
+font-size: 14px;
+}
+
+
+.status-good {
+
+    color: #00b050;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+
+.status-card p {
+color: #888;
+margin-bottom: 5px;
+}
+
+
+.status-card span {
+font-size: 18px;
+}
+
+
+/*===================
+        BUTTONS
+=====================*/
+
+
+button {
+width: 90%;
+
+max-width: 420px;
+
+height: 60px;
+
+border-radius: 12px;
+
+font-size: 20px;
+
+font-weight: bold;
+
+cursor: pointer;
+
+transition: 0.2s;
+}
+
+
+/* CHECK-IN BUTTON*/
+
+.good-button {
+background: #0b6b25;
+color: white;
+border: 1px solid #00b050;
+margin-top: 35px;
+
+}
+
+
+.good-button:hover {
+background: #098342;
+transform: scale(1.03);
+}
+
+
+
+/* SOS BUTTON*/
+
+.sos-button {
+background: #650000;
+color: white;
+border: 1px solid #b00000;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+
+
+.sos-button small {
+font-size: 12px;
+margin-top: 6px;
+letter-spacing: 2px;
+}
+
+.sos-button:hover {
+background: #900000;
+
+transform: scale(1.03);
+}
+
+
+
+.good-button {
+
+    background: #0b6b35 !important;
+
+    color: white !important;
+
+    border: 1px solid #00b050 !important;
+
+}
+
+
+/* =====================
+   SOS COUNTDOWN KARTE
+===================== */
+
+
+#sosBox {
+
+    display: none;
+
+    width: 90%;
+
+    max-width: 420px;
+
+    background: #101010;
+
+    border: 1px solid #8b0000;
+
+    border-radius: 12px;
+
+    padding: 25px;
+
+    text-align: center;
+
+}
+
+
+
+#sosBox::before {
+
+    content: "SOS SYSTEM";
+
+    display: block;
+
+    color: #888;
+
+    font-size: 14px;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+#countdown {
+
+    font-size: 60px;
+
+    font-weight: bold;
+
+    color: #ff1a1a;
+
+    margin: 20px;
+
+}
+
+
+
+#cancelSos {
+
+    width: 100%;
+
+    height: 55px;
+
+    background: #202020;
+
+    color: white;
+
+    border: 1px solid #555;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+}
+
+
+
+#cancelSos:hover {
+
+    background: #333;
+
+}
+
+
+/* =====================
+   SETUP
+===================== */
+
+
+.setup-card {
+
+    width: 90%;
+
+    max-width: 420px;
+
+    background: #101010;
+
+    border: 1px solid #222;
+
+    border-radius: 12px;
+
+    padding: 30px;
+
+    text-align: center;
+
+}
+
+
+
+.setup-card h2 {
+
+    letter-spacing: 3px;
+
+    font-size: 20px;
+
+}
+
+
+
+.setup-text {
+
+    color: #888;
+
+    margin-bottom: 30px;
+
+}
+
+
+
+.setup-card input {
+
+    width: 100%;
+
+    height: 50px;
+
+    margin-bottom: 15px;
+
+    background: #050505;
+
+    color: white;
+
+    border: 1px solid #333;
+
+    border-radius: 10px;
+
+    padding-left: 15px;
+
+    font-size: 15px;
+
+}
+
+
+
+.setup-card input:focus {
+
+    outline: none;
+
+    border-color: #00b050;
+
+}
+
+
+.setup-card select {
+
+    width: 100%;
+
+    height: 50px;
+
+    margin-bottom: 15px;
+
+    background: #050505;
+
+    color: white;
+
+    border: 1px solid #333;
+
+    border-radius: 10px;
+
+    padding-left: 15px;
+
+    font-size: 15px;
+
+}
+
+
+
+.setup-card select:focus {
+
+    outline: none;
+
+    border-color: #00b050;
+
+}
+
+
+
+
+.setup-card select {
+
+    appearance: none;
+
+    width: 100%;
+
+    height: 50px;
+
+    margin-bottom: 15px;
+
+    background: #050505;
+
+    color: white;
+
+    border: 1px solid #333;
+
+    border-radius: 10px;
+
+    padding-left: 15px;
+
+    font-size: 15px;
+
+}
+
+
+/* =====================
+   KONTAKTE
+===================== */
+
+
+.section-title {
+
+    text-align: left;
+
+    color: #888;
+
+    font-size: 13px;
+
+    letter-spacing: 2px;
+
+    margin-top: 25px;
+
+}
+
+
+
+.add-contact {
+
+    height: 45px;
+
+    background: transparent;
+
+    color: #00b050;
+
+    border: 1px solid #00b050;
+
+    font-size: 14px;
+
+    margin-top: 5px;
+
+}
+
+
+
+.add-contact:hover {
+
+    background: #0b6b35;
+
+    color: white;
+
+}
+
+/* =====================
+   AKTIVES PROFIL
+===================== */
+
+.active-profile {
+
+    margin-top: 25px;
+
+    text-align: center;
+
+}
+
+.active-profile span {
+
+    display: block;
+
+    color: #777;
+
+    font-size: 12px;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 8px;
+
+}
+
+.active-profile h2 {
+
+    margin: 0;
+
+    font-size: 24px;
+
+    color: white;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* =====================
+   SEITENMENÜ
+===================== */
+
+#sideMenu {
+
+    position: fixed;
+
+    top: 0;
+
+    left: -280px;
+
+    width: 260px;
+
+    height: 100%;
+
+    background: #101010;
+
+    border-right: 1px solid #222;
+
+    transition: 0.3s;
+
+    padding: 30px;
+
+    z-index: 1000;
+
+}
+
+#sideMenu.open {
+
+    left: 0;
+
+}
+
+#sideMenu h2 {
+
+    margin-bottom: 30px;
+
+    letter-spacing: 2px;
+
+}
+
+#sideMenu a {
+
+    display: block;
+
+    color: white;
+
+    text-decoration: none;
+
+    padding: 15px 0;
+
+    border-bottom: 1px solid #222;
+
+    transition: .2s;
+
+}
+
+#sideMenu a:hover {
+
+    color: #00b050;
+
+}
+
+#overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0,0,0,.5);
+
+    display: none;
+
+    z-index: 900;
+
+}
+
+#overlay.show {
+
+    display: block;
+
+}
+
+
+
+
+.menu-header{
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+#closeMenu{
+
+    width: 40px;
+
+    height: 40px;
+
+    background: transparent;
+
+    border: none;
+
+    color: white;
+
+    font-size: 26px;
+
+    cursor: pointer;
+
+}
+
+
+
+#closeMenu:hover{
+
+    color: #00b050;
+
+}
+
+
+
+
+/* =====================
+   SOS OVERLAY
+===================== */
+
+#sosOverlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0,0,0,0.94);
+
+    display: none;
+
+    justify-content: center;
+
+    align-items: center;
+
+    z-index: 2000;
+
+}
+
+
+.alarmCard {
+
+    width: 85%;
+
+    max-width: 360px;
+
+    background: #0c0c0c;
+
+    border: 1px solid #a00000;
+
+    border-radius: 16px;
+
+    padding: 30px 20px;
+
+    text-align: center;
+
+    box-shadow: 0 0 25px rgba(255,0,0,0.15);
+
+}
+
+
+
+.alarmCard h1 {
+
+    margin: 0;
+
+    color: #ff2222;
+
+    font-size: 50px;
+
+    letter-spacing: 8px;
+
+}
+
+
+
+.alarmCard p {
+
+    color: #888;
+
+    font-size: 12px;
+
+    letter-spacing: 3px;
+
+    margin-top: 10px;
+
+}
+
+
+
+#alarmCountdown {
+
+    margin: 35px 0;
+
+    font-size: 85px;
+
+    font-weight: bold;
+
+    color: white;
+
+}
+
+
+
+#cancelAlarm,
+#instantAlarm {
+
+    width: 75%;
+
+    height: 45px;
+
+    margin: 10px auto;
+
+    display: block;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+}
+
+
+
+#cancelAlarm {
+
+    background: #151515;
+
+    color: white;
+
+    border: 1px solid #555;
+
+}
+
+
+
+#instantAlarm {
+
+    background: #700000;
+
+    color: white;
+
+    border: 1px solid #ff2222;
+
+}
+
+
+
+#cancelAlarm:hover {
+
+    background: #333;
+
+}
+
+
+
+#instantAlarm:hover {
+
+    background: #a00000;
+
+}
+
+
+/* =====================
+   SOS SCHIEBER
+===================== */
+
+
+#slideAlarm {
+
+    width: 85%;
+
+    height: 55px;
+
+    background: #300000;
+
+    border: 1px solid #ff2222;
+
+    border-radius: 30px;
+
+    position: relative;
+
+    margin: 20px auto;
+
+    overflow: hidden;
+
+}
+
+
+
+#slideText {
+
+    text-align: center;
+
+    line-height: 55px;
+
+    color: #aaa;
+
+    font-size: 13px;
+
+    letter-spacing: 2px;
+
+}
+
+
+
+#slideButton {
+
+    position: absolute;
+
+    left: 5px;
+
+    top: 5px;
+
+    width: 45px;
+
+    height: 45px;
+
+    background: #ff2222;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 20px;
+
+    cursor: grab;
+
+}
+
+
+
+#liveMap {
+
+    width: 100%;
+
+    height: 240px;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    margin: 20px 0;
+
+    border: 1px solid #333;
+
+}
+
+
+
+
+/* =====================
+   PROFESSIONELLER SOS MODUS
+===================== */
+
+
+.alarmCard {
+
+    width: 95%;
+    max-width: 500px;
+
+    background: #090909;
+
+    border: 1px solid #a00000;
+
+    border-radius: 18px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    box-shadow:
+    0 0 40px rgba(255,0,0,0.25);
+
+}
+
+
+/* SOS Kopf */
+
+.alarmHeader {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+}
+
+
+
+.alarmHeader h1 {
+
+    margin: 0;
+
+    color: #ff1b1b;
+
+    font-size: 55px;
+
+    letter-spacing: 8px;
+
+}
+
+
+
+#alarmStatus {
+
+    color: #ff5555;
+
+    font-size: 13px;
+
+    letter-spacing: 3px;
+
+}
+
+
+
+/* Karte */
+
+#liveMap {
+
+    width: 100%;
+
+    height: 260px;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    margin: 20px 0;
+
+    border: 1px solid #333;
+
+}
+
+
+
+/* GPS Status */
+
+.gpsStatus {
+
+    color: #aaa;
+
+    font-size: 13px;
+
+    letter-spacing: 1px;
+
+}
+
+
+
+/* Countdown */
+
+
+#alarmCountdown {
+
+    font-size: 80px;
+
+    font-weight: bold;
+
+    color: white;
+
+    margin: 20px 0;
+
+    text-shadow:
+    0 0 20px red;
+
+}
+
+
+
+/* Abbrechen */
+
+#cancelAlarm {
+
+    width: 80%;
+
+    height: 50px;
+
+    background: #202020;
+
+    color: white;
+
+    border:
+
+    1px solid #555;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+
+}
+
+
+
+#cancelAlarm:hover {
+
+    background: #333;
+
+}
+
+
+
+/* =====================
+   SOS SCHIEBER
+===================== */
+
+
+#slideAlarm {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 60px;
+
+    margin-top: 20px;
+
+    background: #300000;
+
+    border: 1px solid #900;
+
+    border-radius: 30px;
+
+    overflow: hidden;
+
+}
+
+
+
+#slideText {
+
+    text-align: center;
+
+    line-height: 60px;
+
+    color: #aaa;
+
+    font-size: 13px;
+
+    letter-spacing: 2px;
+
+}
+
+
+
+#slideButton {
+
+    position: absolute;
+
+    left: 5px;
+
+    top: 5px;
+
+    width: 50px;
+
+    height: 50px;
+
+
+    border-radius: 50%;
+
+
+    background: #ff0000;
+
+
+    color: white;
+
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+
+    font-size: 25px;
+
+
+    cursor: grab;
+
+
+    box-shadow: 0 0 15px red;
+
+}

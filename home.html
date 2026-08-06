@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SAFEPOINT</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+
+</head>
+
+
+<body>
+
+
+<header class="topbar">
+
+
+    <div id="menuButton" class="menu">
+        ☰
+    </div>
+
+
+    <div class="logo">
+
+        <h1>SAFEPOINT</h1>
+
+        <p>
+            PERSONAL EMERGENCY SYSTEM
+        </p>
+
+    </div>
+
+
+    <div class="active-profile">
+
+        <span>
+            AKTIVES PROFIL
+        </span>
+
+        <h2 id="userName">
+            -
+        </h2>
+
+    </div>
+
+
+</header>
+
+
+
+
+
+<nav id="sideMenu">
+
+
+    <div class="menu-header">
+
+        <button id="closeMenu">
+            ✕
+        </button>
+
+    </div>
+
+
+    <h2>
+        SAFEPOINT
+    </h2>
+
+
+    <a href="#">
+        Startseite
+    </a>
+
+
+    <a href="#">
+        Mein Profil
+    </a>
+
+
+    <a href="#">
+        Notfall
+    </a>
+
+
+    <a href="#">
+        Familie
+    </a>
+
+
+    <a href="#">
+        Einstellungen
+    </a>
+
+
+    <a href="#">
+        ℹ Über SAFEPOINT
+    </a>
+
+
+</nav>
+
+
+
+
+
+<div id="overlay"></div>
+
+
+
+
+
+<main>
+
+
+
+<section class="status-card">
+
+
+    <h3>
+        SYSTEM STATUS
+    </h3>
+
+
+
+    <div class="status-good">
+
+        ● ALLES GUT
+
+    </div>
+
+
+
+    <p>
+        Letzter Check-In
+    </p>
+
+
+
+    <span id="lastCheckin">
+
+        noch kein Check-In
+
+    </span>
+
+
+</section>
+
+
+
+
+
+<button 
+id="checkinButton"
+class="good-button">
+
+    ALLES IST GUT
+
+</button>
+
+
+
+
+
+<button 
+id="sosButton"
+class="sos-button">
+
+
+    SOS
+
+
+    <small>
+        NOTFALL AUSLÖSEN
+    </small>
+
+
+</button>
+
+
+
+</main>
+
+
+
+
+
+
+
+<!-- SOS FENSTER -->
+
+
+<div id="sosOverlay">
+
+
+
+    <div class="alarmCard">
+
+
+
+        <div class="alarmHeader">
+
+
+            <h1>
+                SOS
+            </h1>
+
+
+
+            <span id="alarmStatus">
+
+                BEREIT
+
+            </span>
+
+
+        </div>
+
+
+
+
+
+        <p>
+            NOTFALLSYSTEM AKTIV
+        </p>
+
+
+
+
+
+        <div id="liveMap"></div>
+
+
+
+
+
+        <div class="gpsStatus">
+
+            📍 Standort wird gesucht...
+
+        </div>
+
+
+
+
+
+        <div id="alarmCountdown">
+
+            10
+
+        </div>
+
+
+
+
+
+        <button id="cancelAlarm">
+
+            ABBRECHEN
+
+        </button>
+
+        <div id="slideAlarm">
+
+    <div id="slideText">
+        SCHIEBEN ZUM SENDEN
+    </div>
+
+
+    <div id="slideButton">
+        ➜
+    </div>
+
+</div>
+
+
+
+
+    </div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+
+<script src="script.js"></script>
+
+
+
+</body>
+
+
+</html>
